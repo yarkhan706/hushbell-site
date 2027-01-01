@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hushbell: The Last Bell</title>
+<meta name="description" content="Ring to light the dark. But the Listeners hear you. A hand-inked adventure for Android.">
+<meta name="theme-color" content="#142536">
+<link rel="canonical" href="https://yarkhan706.github.io/hushbell-site/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hushbell: The Last Bell">
+<meta property="og:description" content="Ring to light the dark. But the Listeners hear you.">
+<meta property="og:url" content="https://yarkhan706.github.io/hushbell-site/">
+<meta property="og:image" content="https://yarkhan706.github.io/hushbell-site/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="stylesheet" href="style.css">
+<script src="bell.js" defer></script>
+</head>
+<body>
+
+<header class="scene">
+  <div class="clouds"></div>
+  <div class="glow"></div>
+  <img class="moon" src="img/moon.webp" alt="">
+  <img class="pines left" src="img/pines_left.webp" alt="">
+  <img class="pines right" src="img/pines_right.webp" alt="">
+  <div class="listener" data-near="0"></div>
+  <img class="hill" src="img/ground.webp" alt="">
+  <div class="land"></div>
+  <div class="tavi" role="img" aria-label="Tavi, a small boy in a hooded cloak, holds up a golden bell in front of the moon"></div>
+  <div class="night"></div>
+  <div class="ring"></div>
+  <h1 class="title"><img src="img/logo.webp" width="900" height="230" alt="Hushbell"></h1>
+  <div class="controls">
+    <p class="says" aria-live="polite">Ring to light the dark. But the Listeners hear you.</p>
+    <div class="buttons">
+      <button class="bell" type="button">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a1.6 1.6 0 0 0-1.6 1.6v.6C7.700 4.900 6 7.200 6 10v4.500L4 17.500V19h16v-1.500l-2-3V10c0-2.800-1.700-5.100-4.400-5.800v-.6A1.600 1.600 0 0 0 12 2Zm-2.300 18a2.300 2.300 0 0 0 4.600 0Z"/></svg>
+        Ring the bell
+      </button>
+      <a class="plain" href="#trailer">Watch the trailer</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="rule wide">
+    <div class="pair">
+      <img src="img/crystal.webp" srcset="img/crystal-s.webp 800w, img/crystal.webp 1600w" sizes="(min-width: 860px) 56vw, 92vw" width="1600" height="900" loading="lazy" alt="Tavi rings the bell in a crystal cave, and a golden ring of light spreads around him">
+      <div>
+        <h2>Ring, and the world answers.</h2>
+        <p>Your bell opens the way. It wakes flowers, lifts the water, breaks ice and slows the clocks.</p>
+      </div>
+    </div>
+    <div class="pair turned">
+      <img src="img/town.webp" srcset="img/town-s.webp 800w, img/town.webp 1600w" sizes="(min-width: 860px) 56vw, 92vw" width="1600" height="900" loading="lazy" alt="Tavi walks softly between the long legs of a Listener in a town at night">
+      <div>
+        <h2>Stay silent, and they pass you by.</h2>
+        <p>The Listeners are blind, tall and fast, and they hunt by ear. Walk softly and you can slip between their legs. Ring at the wrong moment and you had better run.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="film wide" id="trailer">
+    <h2>One night the great bell stopped.</h2>
+    <video controls preload="none" playsinline poster="img/mountain.webp" width="1280" height="720" aria-label="Trailer for Hushbell, 48 seconds">
+      <source src="media/trailer.mp4" type="video/mp4">
+    </video>
+  </section>
+
+  <section class="chapters">
+    <h2>Five chapters into the dark</h2>
+    <p><span>Fifteen levels, each with five golden moths to find. Lights on the way save your progress.</span></p>
+    <article class="chapter">
+      <img src="img/valley.webp" srcset="img/valley-s.webp 800w, img/valley.webp 1600w" sizes="100vw" width="1600" height="900" loading="lazy" alt="Tavi runs through a dark green forest">
+      <div><h3>I. The Hushed Valley</h3><p>Forest, marsh and an old mill.</p></div>
+    </article>
+    <article class="chapter">
+      <img src="img/town.webp" srcset="img/town-s.webp 800w, img/town.webp 1600w" sizes="100vw" width="1600" height="900" loading="lazy" alt="A town at night with lanterns and a Listener in the street">
+      <div><h3>II. The Drowned Town</h3><p>Streets under water, and roofs in the storm.</p></div>
+    </article>
+    <article class="chapter">
+      <img src="img/mountain.webp" srcset="img/mountain-s.webp 800w, img/mountain.webp 1600w" sizes="100vw" width="1600" height="900" loading="lazy" alt="Tavi jumps ahead of an avalanche between snowy pines">
+      <div><h3>III. The Glass Mountain</h3><p>Thin ice, singing caves and the avalanche.</p></div>
+    </article>
+    <article class="chapter">
+      <img src="img/city.webp" srcset="img/city-s.webp 800w, img/city.webp 1600w" sizes="100vw" width="1600" height="900" loading="lazy" alt="Tavi runs from a burning machine in a hall full of gears">
+      <div><h3>IV. The Clockwork City</h3><p>Saws, presses, and guards that copy your steps.</p></div>
+    </article>
+    <article class="chapter">
+      <img src="img/tower.webp" srcset="img/tower-s.webp 800w, img/tower.webp 1600w" sizes="100vw" width="1600" height="900" loading="lazy" alt="Tavi rings his bell in a boat below a large moon and hanging bells">
+      <div><h3>V. The Silent Tower</h3><p>Where somebody sits and listens.</p></div>
+    </article>
+  </section>
+
+  <section class="rule wide">
+    <div class="pair">
+      <img src="img/comic.webp" srcset="img/comic-s.webp 800w, img/comic.webp 1600w" sizes="(min-width: 860px) 56vw, 92vw" width="1600" height="900" loading="lazy" alt="A comic page: the golden bell rings, the bell falls silent, and Tavi sets out with the last bell">
+      <div>
+        <h2>Who stopped the bells, and why?</h2>
+        <p>Between the chapters the story is told in moving comic pages with voices. The answer waits at the top of the tower.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="price wide">
+    <h2>The first chapter is free, without ads.</h2>
+    <p>After it you choose how to go on. You can change your mind and buy the full game later too.</p>
+    <div class="ways">
+      <div>
+        <h3>Buy it once for $1.99</h3>
+        <p>All five chapters and no ads anywhere. Google Play remembers it, so it comes back on a new phone. The price can differ in your country.</p>
+      </div>
+      <div>
+        <h3>Go on for free, with ads</h3>
+        <p>After a fall, watch an ad to go on from the last light, or start the level again. Now and then an ad comes between two levels, never while you play.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="dawn">
+    <img src="img/morning.webp" width="1600" height="900" loading="lazy" alt="The great bell rings in golden morning light">
+    <div>
+      <h2>Bring back the morning.</h2>
+      <p>Coming to Google Play for Android.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wide">
+    <span>Hushbell: The Last Bell</span>
+    <a href="privacy.html">Privacy policy</a>
+    <a href="terms.html">Terms of service</a>
+    <a href="mailto:asfandyarkhan.dev@gmail.com">asfandyarkhan.dev@gmail.com</a>
+  </div>
+</footer>
+</body>
+</html>
